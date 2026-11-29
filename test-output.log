@@ -1,0 +1,81 @@
+Nov 29 09:57:13 htch-runtime systemd[1]: Started lowland-1.service - /bin/bash /home/hatch/workspace/lowland/run-tests.sh.
+   Compiling lowland v0.1.0 (/home/hatch/workspace/lowland)
+    Finished `release` profile [optimized] target(s) in 11.70s
+     Running unittests src/lib.rs (target/release/deps/lowland-1f31fe5f241d27b6)
+running 26 tests
+test json::tests::equiv_ignores_object_key_order ... ok
+test json::tests::parses_record_shapes ... ok
+test key::tests::bytes_pass_as_is ... ok
+test key::tests::length_bounds_fail_closed ... ok
+test key::tests::malformed_strings_fail_closed ... ok
+test key::tests::repro_hex_string_decodes_to_intended_bytes ... ok
+test record::tests::defect_tail_shapes_both_refused ... ok
+test record::tests::key_order_is_not_a_mismatch ... ok
+test key::tests::uppercase_hex_decodes_identically ... ok
+test record::tests::array_line_is_not_a_record ... ok
+test record::tests::write_form_must_itself_pass_the_strict_reader ... ok
+test record::tests::valid_record_round_trips ... ok
+test record::tests::schema_2_is_unsupported ... ok
+test record::tests::writer_transforming_the_record_is_a_mismatch ... ok
+test record::tests::missing_schema_and_garbage_refused ... ok
+test recovery::tests::index_matches_recovered_formula ... ok
+test recovery::tests::invalid_measurements_fail_closed ... ok
+test tail::tests::terminated_bad_final_line_is_corruption_not_torn_tail ... ok
+test tail::tests::torn_tail_invalid_utf8_recovers_valid_prefix ... ok
+test tail::tests::torn_tail_reports_dropped_byte_count ... ok
+test tail::tests::truncated_json_final_line_is_torn_tail ... ok
+test tail::tests::unterminated_valid_final_line_is_clean ... ok
+test tail::tests::whole_file_one_torn_line ... ok
+test recovery::tests::priority_is_bounded_and_monotonic_in_the_index ... ok
+test tail::tests::empty_input_is_clean ... ok
+test tail::tests::mid_file_invalid_utf8_is_corruption_with_offset ... ok
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+   Doc-tests lowland
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+CARGO_RC=0
+Nov 29 09:57:27 htch-runtime systemd[1]: lowland-1.service: Deactivated successfully.
+Nov 29 09:57:27 htch-runtime systemd[1]: lowland-1.service: Consumed 2.630s CPU time.
+Nov 29 09:59:13 htch-runtime systemd[1]: Started lowland-2.service - /bin/bash /home/hatch/workspace/lowland/run-tests.sh.
+   Compiling lowland v0.1.0 (/home/hatch/workspace/lowland)
+    Finished `release` profile [optimized] target(s) in 15.90s
+     Running unittests src/lib.rs (target/release/deps/lowland-1f31fe5f241d27b6)
+running 31 tests
+test claim::tests::empty_claim_is_unsatisfiable ... ok
+test claim::tests::genuine_claim_is_proven ... ok
+test claim::tests::artifact_embedded_key_fails_against_caller_pin ... ok
+test claim::tests::missing_anchor_and_bad_signature_block ... ok
+test claim::tests::self_signed_empty_bundle_is_not_proven ... ok
+test json::tests::equiv_ignores_object_key_order ... ok
+test json::tests::parses_record_shapes ... ok
+test key::tests::bytes_pass_as_is ... ok
+test key::tests::length_bounds_fail_closed ... ok
+test key::tests::malformed_strings_fail_closed ... ok
+test key::tests::uppercase_hex_decodes_identically ... ok
+test key::tests::repro_hex_string_decodes_to_intended_bytes ... ok
+test record::tests::array_line_is_not_a_record ... ok
+test record::tests::defect_tail_shapes_both_refused ... ok
+test record::tests::key_order_is_not_a_mismatch ... ok
+test record::tests::missing_schema_and_garbage_refused ... ok
+test record::tests::valid_record_round_trips ... ok
+test record::tests::schema_2_is_unsupported ... ok
+test recovery::tests::invalid_measurements_fail_closed ... ok
+test recovery::tests::index_matches_recovered_formula ... ok
+test record::tests::write_form_must_itself_pass_the_strict_reader ... ok
+test record::tests::writer_transforming_the_record_is_a_mismatch ... ok
+test recovery::tests::priority_is_bounded_and_monotonic_in_the_index ... ok
+test tail::tests::empty_input_is_clean ... ok
+test tail::tests::mid_file_invalid_utf8_is_corruption_with_offset ... ok
+test tail::tests::terminated_bad_final_line_is_corruption_not_torn_tail ... ok
+test tail::tests::torn_tail_invalid_utf8_recovers_valid_prefix ... ok
+test tail::tests::torn_tail_reports_dropped_byte_count ... ok
+test tail::tests::truncated_json_final_line_is_torn_tail ... ok
+test tail::tests::unterminated_valid_final_line_is_clean ... ok
+test tail::tests::whole_file_one_torn_line ... ok
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+   Doc-tests lowland
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+CARGO_RC=0
+Nov 29 09:59:31 htch-runtime systemd[1]: lowland-2.service: Deactivated successfully.
+Nov 29 09:59:31 htch-runtime systemd[1]: lowland-2.service: Consumed 3.239s CPU time.
